@@ -1,4 +1,4 @@
-FROM --platform=linux/amd64 ghcr.io/gmeligio/flutter-web:3.50.0 AS web_builder
+FROM --platform=linux/amd64 ghcr.io/gmeligio/flutter-web:3.50.1 AS web_builder
 
 # Set working directory
 WORKDIR /app
